@@ -1,0 +1,27 @@
+# ===== 本地敏感配置（含真实 WiFi 密码，绝不上传）=====
+discord_epd/config.h
+
+# ===== 编译/构建产物 =====
+build*/
+*.bin
+*.elf
+*.map
+*.log
+backup/
+
+# ===== 下载的工具二进制 =====
+arduino-cli.exe
+arduino-cli.zip
+
+# ===== 第三方参考仓库（请自行克隆，见 README）=====
+ref_bad_apple/
+
+# ===== 运行时产物 =====
+__pycache__/
+*.pyc
+server/*.log
+*.png
+
+# ===== 扫描结果与临时备份 =====
+i2c_scan_result.txt
+*.bak
